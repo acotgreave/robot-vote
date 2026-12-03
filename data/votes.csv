@@ -576,3 +576,4 @@ vote_id,timestamp_utc,robot,robot_label,country,region,city,event,source
 578,2026-11-27T08:56:54.775Z,blue,Blue Bomber (This AI tech is amazing),RS,Central Serbia,Savski Venac,dsc,web
 579,2026-11-27T08:58:14.930Z,blue,Blue Bomber (This AI tech is amazing),RS,Central Serbia,Savski Venac,,web
 580,2026-11-30T18:51:04.599Z,red,Red Rocker (AI is too dangerous),US,Florida,Orlando,dsc,web
+581,2026-12-03T10:44:42.215Z,red,Red Rocker (AI is too dangerous),GB,England,Staines,,web
